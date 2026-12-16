@@ -1,0 +1,26 @@
+# Godot 4 caches & build outputs
+.godot/
+*.translation
+
+# Android build tree & exported binaries / debug symbols (APK goes in GitHub Releases)
+android/
+*.apk
+*.aab
+*.idsig
+*.keystore
+*.jks
+export_presets.cfg
+
+# Internal dev notes, scripts & marketing scratch assets
+RECOIL_DESIGN_AND_HANDOFF.md
+tools/
+store_assets/*
+!store_assets/feature_graphic_1024x500.png
+!store_assets/screenshots/
+
+# Python / OS / temp files
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db

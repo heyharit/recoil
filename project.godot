@@ -1,0 +1,44 @@
+; Engine configuration file.
+; Generated for RECOIL — Newton's 3rd Law Monochrome Puzzle Game.
+
+config_version=5
+
+[application]
+
+config/name="RECOIL"
+run/main_scene="res://scenes/main/MainGame.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+boot_splash/bg_color=Color(0.976471, 0.976471, 0.964706, 1)
+boot_splash/show_image=true
+boot_splash/image="res://icon_adaptive_fg.png"
+boot_splash/fullsize=false
+config/icon="res://icon_recoil.png"
+
+[autoload]
+
+InkTheme="*res://scripts/autoload/InkTheme.gd"
+AudioFX="*res://scripts/autoload/AudioFX.gd"
+SaveProgress="*res://scripts/autoload/SaveProgress.gd"
+MonetizationManager="*res://scripts/autoload/MonetizationManager.gd"
+CloudSync="*res://scripts/autoload/CloudSync.gd"
+MultiplayerManager="*res://scripts/autoload/MultiplayerManager.gd"
+
+[display]
+
+window/size/viewport_width=540
+window/size/viewport_height=900
+window/size/window_width_override=540
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=true
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.976471, 0.976471, 0.964706, 1)
